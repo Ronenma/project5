@@ -1,0 +1,127 @@
+<c:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:c="sap.ui.core"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:l="sap.ui.layout"
+>
+    <!-- @ui5ignore -->
+    <Dialog
+        title="Enter Details"
+        id="myFormDialog"
+        contentWidth="800px"
+        
+    >
+        <!-- @ui5ignore -->
+        <f:SimpleForm
+            id="simpleForm"
+            editable="true"
+            title="Network Create"
+            layout="ResponsiveGridLayout"
+            labelSpanXL="4"
+            labelSpanL="4"
+            labelSpanM="4"
+            adjustLabelSpan="false"
+            emptySpanXL="4"
+            emptySpanL="4"
+            emptySpanM="4"
+            columnsXL="1"
+            columnsL="1"
+            
+            maxContainerCols="1"
+        >
+            <f:content>
+                <Label text="Client" />
+                <Text text="{Form>/Mandt}" />
+
+                <Label text="Network" />
+                <Input
+                    value=""
+                  
+                >   <layoutData>
+                        <l:GridData span="XL3 L3 M3 S3" />
+                    </layoutData>
+                </Input>
+                <Label text="Order Type" />
+                <Input
+                    value="{Form>/Auart}"
+                  >
+                    <layoutData>
+                        <l:GridData span="XL2 L2 M2 S2" />
+                    </layoutData>
+                </Input>
+                <Label text="reference order" />
+                <Input
+                    value="{Form>/Refnr}"
+                    required="true">
+                    <layoutData>
+                        <l:GridData span="XL3 L3 M3 S3" />
+                    </layoutData>
+                </Input>
+                <Label text="Enter by" />
+                <Input
+                    value="{Form>/Ernam}"
+                    required="true">
+                    <layoutData>
+                        <l:GridData span="XL2 L2 M2 S2" />
+                    </layoutData>
+                </Input>
+                 <Label text="Change by" />
+                <Input
+                    value="{Form>/Aenam}"
+                    required="true">
+                    <layoutData>
+                        <l:GridData span="XL2 L2 M2 S2" />
+                    </layoutData>
+                </Input>
+                <Label text="Description" />
+                <Input
+                    value=""
+                    required="true">
+                    <layoutData>
+                        <l:GridData span="XL6 L6 M6 S6" />
+                    </layoutData>
+                </Input>
+                 <Label text="Long Text" />
+                <Input
+                    value="{Form>/Ltext}"
+                    required="true">
+                    <layoutData>
+                        <l:GridData span="XL6 L6 M6 S6" />
+                    </layoutData>
+                </Input>
+                  <Label text="Conpany Code" />
+                <Input
+                    value="{Form>/Bukrs}"
+                    required="true">
+                    <layoutData>
+                        <l:GridData span="XL2 L2 M2 S2" />
+                    </layoutData>
+                </Input>
+                  <Label text="Plant" />
+                <Input
+                    value="{Form>/Werks}"
+                    required="true">
+                    <layoutData>
+                        <l:GridData span="XL2 L2 M2 S2" />
+                    </layoutData>
+                </Input>
+                 
+            </f:content>
+        </f:SimpleForm>
+        <beginButton>
+            <!-- @ui5ignore -->
+            <Button
+                text="Save"
+                press="onSave"
+                type="Emphasized"
+            />
+        </beginButton>
+        <endButton>
+            <!-- @ui5ignore -->
+            <Button
+                text="Cancel"
+                press="onCancel"
+            />
+        </endButton>
+    </Dialog>
+</c:FragmentDefinition>

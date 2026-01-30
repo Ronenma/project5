@@ -1,0 +1,63 @@
+<mvc:View
+    controllerName="project5.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    
+    xmlns="sap.m"
+    displayBlock="true"
+    height="100%"
+    busyIndicatorDelay="0"
+>
+    <Page>
+        <!-- @ui5ignore -->
+        <Table
+            id="idTable"
+            items="{Net>/results}"
+        >
+            <columns>
+                <Column width="200px">
+                    <Text text="Network Number" />
+                </Column>
+                <Column width="200px">
+                    <Text text="Network Description" />
+                </Column>
+                <Column width="100px">
+                    <Text text="Network Type" />
+                </Column>
+                 <Column>
+                    <Text text="Action" />
+                </Column>
+            </columns>
+            <items >
+                <ColumnListItem >
+                    <cells>
+                        <Text text="{Net>Aufnr}" />
+                        <Input value="{Net>Ktext}" editable="{Net>editable}"   />
+                        <Text text="{Net>Auart}" />
+                        <HBox >
+                            <Button 
+                                text="Edit"
+                                icon="sap-icon://edit"
+                                press="onEditButtonPress"
+                                class="sapUiSmallMargin"
+                                
+                            />
+                            <Button
+                                text="Delete"
+                                icon="sap-icon://delete"
+                                class="sapUiSmallMargin"
+                            />
+                               <!-- @ui5ignore -->
+                             <Button
+                                text="Create"
+                                icon="sap-icon://create-form"
+                                press="onCreateButtonPress1"
+                                class="sapUiSmallMargin"
+                                
+                            />
+                        </HBox>
+                    </cells>
+                </ColumnListItem>
+            </items>
+        </Table>
+    </Page>
+</mvc:View>
